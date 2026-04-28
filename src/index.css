@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-amiri: "Amiri", serif;
+  --font-quran: "Amiri Quran", serif;
+  
+  --color-rawnaq-main: var(--rawnaq-main, #064E3B);
+  --color-rawnaq-soft: var(--rawnaq-soft, #ECFDF5);
+  --color-rawnaq-gold: var(--rawnaq-gold, #B48C3D);
+  --color-rawnaq-accent: var(--rawnaq-accent, #10B981);
+  
+  --radius-rawnaq: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-rawnaq-main font-sans selection:bg-rawnaq-accent/20;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+:root {
+  --rawnaq-main: #064E3B;
+  --rawnaq-soft: #ECFDF5;
+  --rawnaq-gold: #B48C3D;
+  --rawnaq-accent: #10B981;
+}
+
+[data-theme='midnight'] {
+  --rawnaq-main: #1E293B;
+  --rawnaq-soft: #F1F5F9;
+  --rawnaq-gold: #64748B;
+  --rawnaq-accent: #3B82F6;
+}
+
+[data-theme='terracotta'] {
+  --rawnaq-main: #451A03;
+  --rawnaq-soft: #FFF7ED;
+  --rawnaq-gold: #92400E;
+  --rawnaq-accent: #D97706;
+}
+
+[data-theme='royal'] {
+  --rawnaq-main: #1E1B4B;
+  --rawnaq-soft: #EEF2FF;
+  --rawnaq-gold: #4338CA;
+  --rawnaq-accent: #6366F1;
+}
+
+.quran-text {
+  font-family: var(--font-quran);
+  direction: rtl;
+  line-height: normal;
+}
+
+.arabic-display {
+  font-family: var(--font-amiri);
+  direction: rtl;
+}
+
+.android-card {
+  @apply bg-white/70 backdrop-blur-xl border border-white shadow-[0_8px_32px_rgba(6,78,59,0.04)];
+}
+
+.glow-mint {
+  background: radial-gradient(circle at center, var(--rawnaq-soft) 0%, transparent 70%);
+}
+
+.glow-gold {
+  background: radial-gradient(circle at center, rgba(180, 140, 61, 0.05) 0%, transparent 70%);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "مِشكاة - Mishkat",
+  "description": "تطبيق إسلامي يهدف لتعطير لسانك بذكر الله من خلال إشعارات دورية بآيات قرآنية مختارة مع الترجمة.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": []
+}
